@@ -1,0 +1,112 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Dark Background Like Screenshot */
+body {
+    background: linear-gradient(135deg, #2c2c2c 50%, #1a1a1a 50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 750px;
+    padding: 20px;
+}
+
+/* White Form Card */
+.apply_box {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Title */
+.apply_box h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #222;
+}
+
+.title_small {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Grid Layout (Important Change) */
+.form_container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+/* Form Controls */
+.form_control,
+.textarea_control {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+/* Focus Effect */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 6px rgba(108, 99, 255, 0.4);
+    outline: none;
+}
+
+/* Make Address Full Width */
+.textarea_control {
+    grid-column: span 2;
+}
+
+/* Button Section */
+.button_container {
+    grid-column: span 2;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Button */
+button {
+    background: #6c63ff;
+    color: #fff;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #4b45c5;
+}
